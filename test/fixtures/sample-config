@@ -1,0 +1,31 @@
+# Global comments at the top of the file
+[default]
+region = us-east-1
+output = json
+
+[profile dev]
+region = us-west-2
+role_arn = arn:aws:iam::123456789012:role/DevRole
+source_profile = default
+
+[profile prod]
+region = us-east-1
+role_arn = arn:aws:iam::112233445566:role/ProdRole
+source_profile = bootstrap
+sso_session = my-sso
+
+[profile bootstrap]
+region = us-east-1
+credential_source = Ec2InstanceMetadata
+
+[sso-session my-sso]
+sso_start_url = https://my-sso.awsapps.com/start
+sso_region = us-east-1
+
+[profile other]
+region = eu-west-1
+services = extra-services
+
+[services extra-services]
+s3 =
+  endpoint_url = http://localhost:4566

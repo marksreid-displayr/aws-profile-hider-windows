@@ -1,0 +1,22 @@
+build/
+out/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+.vs/
+.vscode/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+
+# runtime / debug artifacts
+aph_debug.log
+
+# OS / editor
+Thumbs.db
+*.user
+*~
